@@ -1,6 +1,11 @@
-import { stats } from "@/data/stats"
+'use client';
+import { useLanguage } from "@/i18n/LanguageContext"
+import { getStats } from "@/i18n/translations"
 
 const Stats: React.FC = () => {
+    const { language } = useLanguage();
+    const stats = getStats(language);
+
     return (
         <section id="stats" className="py-10 lg:py-20">
             <div className="grid sm:grid-cols-3 gap-8">

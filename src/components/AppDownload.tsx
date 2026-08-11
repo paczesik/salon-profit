@@ -7,7 +7,8 @@ const AppDownload: React.FC = () => {
     const isPolish = t.storeButtons.downloadOn === 'Pobierz w';
 
     return (
-        <section className="py-12 flex flex-col items-center text-center px-5">
+        <section className="py-12 px-5">
+            <div className="mx-auto max-w-4xl flex flex-col items-center text-center rounded-3xl border border-primary/15 bg-gradient-to-b from-pink-50/80 to-white px-6 py-12 shadow-sm ring-1 ring-white/60">
             <span className="text-sm font-semibold uppercase tracking-widest text-primary mb-3">
                 {isPolish ? 'Aplikacja mobilna' : 'Mobile App'}
             </span>
@@ -46,6 +47,7 @@ const AppDownload: React.FC = () => {
                         <span className="block font-semibold leading-tight">{t.storeButtons.googlePlay}</span>
                     </span>
                 </a>
+            </div>
             </div>
         </section>
     );
