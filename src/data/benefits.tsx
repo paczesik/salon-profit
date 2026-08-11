@@ -25,7 +25,7 @@ export const benefits: IBenefit[] = [
                 icon: <FiTrendingUp size={26} />
             }
         ],
-        imageSrc: "/images/mockup-1.webp"
+        imageSrc: "/images/Mockup.png"
     },
     {
         title: "Set Up Your Salon Costs",
@@ -47,7 +47,7 @@ export const benefits: IBenefit[] = [
                 icon: <FiLayers size={26} />
             }
         ],
-        imageSrc: "/images/mockup-2.webp"
+        imageSrc: "/images/Mockup2.png"
     },
     {
         title: "Manage Your Cosmetics Catalog",
@@ -69,6 +69,6 @@ export const benefits: IBenefit[] = [
                 icon: <FiClock size={26} />
             }
         ],
-        imageSrc: "/images/mockup-1.webp"
+        imageSrc: "/images/Mockup3.png"
     },
 ]
