@@ -14,7 +14,7 @@ const benefitIcons = [
     [<FiHome size={26} key="i3" />, <FiZap size={26} key="i4" />, <FiLayers size={26} key="i5" />],
     [<FiTag size={26} key="i6" />, <FiDroplet size={26} key="i7" />, <FiClock size={26} key="i8" />],
 ];
-const benefitImages = ["/images/mockup-1.webp", "/images/mockup-2.webp", "/images/mockup-1.webp"];
+const benefitImages = ["/images/Mockup.png", "/images/Mockup2.png", "/images/Mockup3.png"];
 
 const statIcons = [
     <TbPigMoney size={34} className="text-primary" key="s0" />,
