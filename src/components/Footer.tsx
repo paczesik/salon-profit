@@ -6,11 +6,10 @@ import { siteDetails } from '@/data/siteDetails';
 import { footerDetails } from '@/data/footer';
 import { getPlatformIconByName } from '@/utils';
 import { useLanguage } from '@/i18n/LanguageContext';
-import { translations } from '@/data/translations';
 
 const Footer: React.FC = () => {
-  const { language } = useLanguage();
-  const t = translations[language].footer;
+  const { t } = useLanguage();
+  const f = t.footer;
   return (
     <footer className="bg-hero-background text-foreground py-10">
       <div className="max-w-7xl w-full mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-10">
@@ -21,9 +20,9 @@ const Footer: React.FC = () => {
           </Link>
         </div>
         <div>
-          <h4 className="text-lg font-semibold mb-4">{t.contact}</h4>
-          {footerDetails.email && <a href={`mailto:${footerDetails.email}`} className="block text-foreground-accent hover:text-foreground">Email: {footerDetails.email}</a>}
-          {footerDetails.telephone && <a href={`tel:${footerDetails.telephone}`} className="block text-foreground-accent hover:text-foreground">Phone: {footerDetails.telephone}</a>}
+          <h4 className="text-lg font-semibold mb-4">{f.contactTitle}</h4>
+          {footerDetails.email && <a href={`mailto:${footerDetails.email}`} className="block text-foreground-accent hover:text-foreground">{f.emailLabel}: {footerDetails.email}</a>}
+          {footerDetails.telephone && <a href={`tel:${footerDetails.telephone}`} className="block text-foreground-accent hover:text-foreground">{f.phoneLabel}: {footerDetails.telephone}</a>}
           {footerDetails.socials && (
             <div className="mt-5 flex items-center gap-5 flex-wrap">
               {Object.keys(footerDetails.socials).map(platformName => {
@@ -40,7 +39,7 @@ const Footer: React.FC = () => {
         </div>
       </div>
       <div className="mt-8 md:text-center text-foreground-accent px-6">
-        <p>Copyright &copy; {new Date().getFullYear()} {siteDetails.siteName}. All rights reserved.</p>
+        <p>Copyright &copy; {new Date().getFullYear()} {siteDetails.siteName}. {f.rights}</p>
         <p className="text-sm mt-2 text-gray-500">Made with &hearts; by <a href="https://nexilaunch.com" target="_blank">Nexi Launch</a></p>
         <p className="text-sm mt-2 text-gray-500">UI kit by <a href="https://ui8.net/youthmind/products/fintech-finance-mobile-app-ui-kit" target="_blank">Youthmind</a></p>
       </div>

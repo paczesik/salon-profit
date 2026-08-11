@@ -1,8 +1,13 @@
+'use client';
 import React from 'react';
 import Image from 'next/image';
-import { testimonials } from '@/data/testimonials';
+import { useLanguage } from '@/i18n/LanguageContext';
+import { getTestimonials } from '@/i18n/translations';
 
 const Testimonials: React.FC = () => {
+    const { language } = useLanguage();
+    const testimonials = getTestimonials(language);
+
     return (
         <div className="grid gap-14 max-w-lg w-full mx-auto lg:gap-8 lg:grid-cols-3 lg:max-w-full">
             {testimonials.map((testimonial, index) => (

@@ -1,16 +1,22 @@
 import type { Metadata } from "next";
 import { GoogleAnalytics } from '@next/third-parties/google';
-import { Be_Vietnam_Pro } from "next/font/google";
+import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { siteDetails } from '@/data/siteDetails';
 import { LanguageProvider } from '@/i18n/LanguageContext';
 import "./globals.css";
 
-const beVietnamPro = Be_Vietnam_Pro({
+const fraunces = Fraunces({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700', '800', '900'],
+  variable: '--font-fraunces',
+});
+
+const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ['latin'],
   weight: ['400', '500', '600', '700', '800'],
-  variable: '--font-be-vietnam-pro',
+  variable: '--font-plus-jakarta-sans',
 });
 
 export const metadata: Metadata = {
@@ -33,8 +39,8 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${beVietnamPro.variable} bg-background`}>
-      <body className={`${beVietnamPro.className} antialiased`}>
+    <html lang="en" className={`${fraunces.variable} ${plusJakartaSans.variable} bg-background`}>
+      <body className={`${plusJakartaSans.className} antialiased`}>
         {siteDetails.googleAnalyticsId && <GoogleAnalytics gaId={siteDetails.googleAnalyticsId} />}
         <LanguageProvider>
           <Header />

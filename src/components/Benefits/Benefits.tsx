@@ -1,8 +1,12 @@
+'use client';
 import BenefitSection from "./BenefitSection"
-
-import { benefits } from "@/data/benefits"
+import { useLanguage } from "@/i18n/LanguageContext"
+import { getBenefits } from "@/i18n/translations"
 
 const Benefits: React.FC = () => {
+    const { language } = useLanguage();
+    const benefits = getBenefits(language);
+
     return (
         <div id="features">
             <h2 className="sr-only">Features</h2>
